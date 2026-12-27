@@ -1,0 +1,6 @@
+direction,n,original_train_correct,augmented_train_correct,fixed,regressed
+original,360,353,354,2,1
+left,360,212,354,142,0
+right,360,209,352,144,1
+up,360,229,353,126,2
+down,360,236,355,120,1
